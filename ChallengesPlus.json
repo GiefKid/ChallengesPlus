@@ -1,0 +1,15 @@
+{
+	"id": "ChallengesPlus",
+	"name": "Challenges+",
+	"display_name": "Challenges+",
+	"author": [
+		"GiefKid"
+	],
+	"description": "Allows Challenges to be played at higher stakes, plus 20 new challenges.",
+	"prefix": "chp",
+	"main_file": "ChallengesPlus.lua",
+	"priority": 0,
+	"version": "0.9.0",
+	"dependencies": ["Steamodded (>=26.829.0)"],
+	"conflicts": []
+}

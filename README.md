@@ -83,8 +83,19 @@ Bugfixes to get Challenges+ to work properly:
 
 ## Installation
 
-1. Install [Lovely](https://github.com/ethangreen-dev/lovely-injector) and [Steamodded](https://github.com/Steamodded/smods).
-2. Drop this folder into your Balatro `Mods` directory (`%AppData%/Balatro/Mods/` on Windows).
+**Already have mods?** [Download Challenges+](https://github.com/GiefKid/ChallengesPlus/releases) and extract it into your Mods folder.
+
+**New to modding Balatro? (Windows)**
+1. Download [Lovely](https://github.com/ethangreen-dev/lovely-injector/releases/latest) (`lovely-x86_64-pc-windows-msvc.zip`).
+2. In Steam, right click Balatro > Manage > Browse local files. Put `winmm.dll` from the zip in that folder.
+3. Start Balatro once, then close it. This creates your Mods folder.
+4. Press Windows+R, paste `%AppData%\Balatro\Mods` and press Enter to open it.
+5. Download [Steamodded](https://github.com/Steamodded/smods/releases/latest) and [Challenges+](https://github.com/GiefKid/ChallengesPlus/releases) ("Source code (zip)" for both), and extract them into that folder.
+6. Start Balatro. The new challenges are #21-40 in the Challenges+ tab.
+
+If a mod doesn't show up, open its folder. If there's only another folder inside, move that one into Mods instead.
+
+On Mac, Linux or Steam Deck, follow [Lovely's instructions](https://github.com/ethangreen-dev/lovely-injector#manual-installation) for steps 1-4.
 
 ## Requirements
 
